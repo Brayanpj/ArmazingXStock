@@ -9,10 +9,6 @@ function App() {
 
         <h1>ArmazingXStock</h1> 
         <p>Gerenciamento de estoque</p>
-        <button 
-        className='btn-consultar-produtos'>Pesquisar
-        </button>
-        
     </>
   )
 }

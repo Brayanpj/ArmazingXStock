@@ -1,6 +1,34 @@
-.btn-consultar-produtos {
-  border-radius: 100px;
-  border-color: #0078D44D; 
-  width: 80px; 
-
+/* Área que agrupa a pesquisa e o botão */
+.global-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
+
+/* Container do input e da lupa */
+.search-container {
+    position: relative;
+}
+
+/* Campo de pesquisa */
+.search-input {
+    padding: 10px 12px 10px 35px;
+}
+
+/* Ícone da lupa */
+.search-icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Botão */
+.btn-consultar-produtos {
+    border-radius: 150px;
+    border-color: #0a89eb4d;
+    width: 100px; 
+    height: 30px;
+}
+
+
