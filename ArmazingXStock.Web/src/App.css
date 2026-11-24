@@ -6,29 +6,40 @@
 }
 
 /* Container do input e da lupa */
-.search-container {
-    position: relative;
-}
-
+.search-container .search-icon {
+    position: relative; 
+} 
 /* Campo de pesquisa */
 .search-input {
-    padding: 10px 12px 10px 35px;
+    padding: 10px 12px 10px 35px; 
+    border-radius: 30px; 
+    border-color: #0a89eb; 
+} 
+
+/* Ativa quando o usuário clica no campo para digitar */
+.search-input:focus {
+    outline: none;
+    background-color: #1e293b;
+    border-color: #0a89eb;
 }
 
 /* Ícone da lupa */
 .search-icon {
     position: absolute;
-    left: 10px;
-    top: 50%;
-    transform: translateY(-50%);
+    left: 20px;
+    top: 50%; 
+    color:#0a89eb;
+    transform: translateY(-50%); 
+    transition: background-color 0,3s;
 }
 
 /* Botão */
 .btn-consultar-produtos {
     border-radius: 150px;
-    border-color: #0a89eb4d;
+    border-color: #0a89eb;
     width: 100px; 
     height: 30px;
+    color:#1e293b;
 }
 
 
