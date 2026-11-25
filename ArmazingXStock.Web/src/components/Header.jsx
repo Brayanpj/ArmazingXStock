@@ -8,12 +8,14 @@ function Header() {
         <div className="global-search"> 
             <div className="search-container">
              <CiSearch className="search-icon" />
-             </div>
+             
           <input
         className="search-input"
         type="text"
         placeholder="Pesquisar no sistema"
-    />
+        
+    /> 
+    </div>
         <button 
         className='btn-consultar-produtos'>Pesquisar
         </button>
