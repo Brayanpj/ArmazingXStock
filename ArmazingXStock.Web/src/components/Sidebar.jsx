@@ -1,6 +1,7 @@
-import '../App.css' 
-import Sidebar from './components/Sidebar'
-import { MdDashboard } from "react-icons/md";
+import '../App.css'  
+import SidebarItem from './SidebarItem'; 
+import { MdDashboard } from "react-icons/md"; 
+
 
 function Sidebar() {
     return (
@@ -11,14 +12,11 @@ function Sidebar() {
 
     <nav className="sidebar-nav">
         <ul>
-            <li>
-                <a href="#">
-                <div className="sidebar-item">
-                <MdDashboard className="sidebar-icon" />
-                Dashboard
-                </div>
-                </a>
-            </li>
+        <SidebarItem
+        texto="Dashboard" 
+        icone={<MdDashboard className="sidebar-icone" />}
+        link="/"
+            />
         </ul>
     </nav>
 </aside>

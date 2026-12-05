@@ -25,18 +25,18 @@
     border-color: #0a89eb; 
 } 
 
-search-container:has(search-input:hover) .search-icon{
+search-container:has(search-input:hover) .search-icone{
     color: #0a89eb;
 }
 /* Mouse sobre a pesquisa */
-.search-container:hover  .search-icon {
+.search-container:hover  .search-icone {
     color: #0a89eb; 
     border-radius: 3px;
 }
 
 /* Quando o input recebe foco */ 
 /* Quando o input recebe foco * :focus-within — quando um elemento interno recebe foco*/
-.search-container:focus-within .search-icon {
+.search-container:focus-within .search-icone {
     color: #0a89eb;
 } 
 
@@ -48,7 +48,7 @@ search-container:has(search-input:hover) .search-icon{
 }
 
 /* Ícone da lupa */
-.search-icon {
+.search-icone {
     position: absolute;
     left: 10px;
     top: 50%; 
@@ -66,6 +66,51 @@ search-container:has(search-input:hover) .search-icon{
     cursor: pointer;
     color:#112142; 
     transition: background-color 0.3s ease, color 0.3s ease;
+} 
+
+.sidebar-icone {
+    font-size: 24px; 
+    display: flex; 
+    color: #E5E7EB;
+} 
+
+.sidebar-link:hover .sidebar-icone {
+    color: #0a89eb;
 }
 
+.sidebar-link:hover {
+    background-color: #1e293b; 
+    border-radius: 5px; 
+    cursor: pointer;
+}
+
+.sidebar-link {
+    text-decoration: none; 
+    color: grey; 
+    display: flex;  
+    padding: 10px;
+    align-items: center;
+    flex-direction: row;
+    justify-content: flex-start; /* Alinha os itens à esquerda */ 
+    gap: 5px; /* GAP esta trabalhando para separar o ícone do texto, ele trabalha entre os filhos do container */
+    transition: background-color 0.3s ease;
+    background-color: #1F2022;
+    width: 100%; 
+}
+
+.sidebar ul {
+    list-style: none;
+    margin: 0px;
+    padding: 0px; 
+    padding-bottom: 10px;
+}
+
+.sidebar-texto {
+    font-size: 16px; 
+    transition: color 0.3s ease; 
+}
+
+.sidebar-link:hover .sidebar-texto {
+    color: #0a89eb;
+}
 

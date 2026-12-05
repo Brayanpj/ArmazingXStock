@@ -1,11 +1,15 @@
-import Header from './components/Header'
+import Header from './components/Header' 
+import Sidebar from './components/Sidebar' 
+import SidebarItem from './components/SidebarItem'
 import './App.css'
 
 function App() {
 
   return (
     <>  
-        <Header />
+        <Sidebar />
+        <Header /> 
+        <SidebarItem />
 
         <h1>ArmazingXStock</h1> 
         <p>Gerenciamento de estoque</p>
